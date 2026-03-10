@@ -1,0 +1,17 @@
+{
+  "student": [
+    {
+      "id": "570b",
+      "name": "Aman Patel ",
+      "fee": "8500",
+      "class": "2"
+    },
+    {
+      "id": "d323",
+      "name": "jaya",
+      "fee": "25800",
+      "class": "10"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
